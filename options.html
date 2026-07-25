@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>LeetCode -> GitHub Sync Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>LeetCode &rarr; GitHub Sync</h1>
+    <p class="hint">
+      Create a GitHub Personal Access Token with the <code>repo</code> scope at
+      <a href="https://github.com/settings/tokens/new" target="_blank">github.com/settings/tokens</a>.
+      It is stored only in your browser's local extension storage.
+    </p>
+
+    <label for="token">GitHub Personal Access Token</label>
+    <input type="password" id="token" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" />
+
+    <label for="owner">Repository Owner (username or org)</label>
+    <input type="text" id="owner" placeholder="your-github-username" />
+
+    <label for="repo">Repository Name</label>
+    <input type="text" id="repo" placeholder="leetcode-solutions" />
+
+    <label for="branch">Branch</label>
+    <input type="text" id="branch" placeholder="main" />
+
+    <button id="save">Save Settings</button>
+    <p id="status"></p>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
